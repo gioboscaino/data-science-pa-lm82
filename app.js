@@ -91,7 +91,12 @@
   const dataBreve = (s) => { const d = daIso(s); return d.getDate() + " " + MESI_BREVI[d.getMonth()] + " " + d.getFullYear(); };
   const ora = () => { const d = new Date(); return pad(d.getHours()) + ":" + pad(d.getMinutes()); };
   const chiaveCorso = (s) => (s || "").toLowerCase().trim();
-  const cognome = (n) => (n || "").replace(/^(prof\.ssa|prof\.|dott\.ssa|dott\.)\s*/i, "").split(" ").slice(-1)[0].toLowerCase();
+  // cognome = ultima parola, più la particella che la precede (Lo Verde, De Cantis, La Cascia, Di Maria)
+  const PARTICELLE = ["lo", "la", "li", "le", "de", "di", "da", "del", "della", "dei", "degli", "dello", "d'"];
+  const cognome = (n) => {
+    const p = (n || "").replace(/^(prof\.ssa|prof\.|dott\.ssa|dott\.)\s*/i, "").trim().toLowerCase().split(/\s+/);
+    return p.length > 2 && PARTICELLE.includes(p[p.length - 2]) ? p.slice(-2).join(" ") : p[p.length - 1] || "";
+  };
 
   function quandoRelativo(s) {
     const diff = Math.round((daIso(s) - oggi()) / 86400000);
@@ -210,7 +215,7 @@
 
     const links = (D.info.link_utili || []);
 
-    return '<header class="top"><div><div class="eyebrow">LM-82 · Statistica e Data Science</div><h1>' + saluto + "</h1></div></header>" +
+    return '<header class="top"><div><div class="eyebrow">LM-82 e LM-Data - Statistica e Data Science</div><h1>' + saluto + "</h1></div></header>" +
       chipsAnno(anno) + hero +
       '<div class="tiles">' +
       '<a class="tile" href="#/docenti"><span class="ic">' + I.cap + "</span>Docenti</a>" +
