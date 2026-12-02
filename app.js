@@ -72,6 +72,7 @@
     D.annoAccademico = lez && lez.anno_accademico;
     D.esami = (esa && esa.esami) || [];
     D.docenti = (doc && doc.docenti) || [];
+    D.altriDocenti = (doc && doc.altri_docenti) || [];
     D.aule = (aul && aul.aule) || [];
     D.rappresentanti = rap || {};
     D.organigramma = org || {};
@@ -390,7 +391,8 @@
   }
 
   function vistaDocente(s) {
-    const d = elencoDocenti().find((x) => slug(x.nome) === s);
+    const d = elencoDocenti().find((x) => slug(x.nome) === s) ||
+      D.altriDocenti.filter((x) => slug(x.nome) === s).map((x) => ({ nome: x.nome, info: x, corsi: new Map() }))[0];
     if (!d) return testata("Docenti", "Docente non trovato", "#/docenti") + piede();
     const info = d.info || {};
     const nomiLezione = new Set();
@@ -460,11 +462,14 @@
 
   function vistaOrganigramma() {
     const O = D.organigramma || {};
-    const docenti = new Set(D.docenti.map((d) => d.nome));
+    // cerca il docente per cognome e iniziale ("Vincenzo Genova" = "Vincenzo Giuseppe Genova"), anche tra chi insegna solo nella L-41
+    const tutti = D.docenti.concat(D.altriDocenti || []);
+    const trova = (n) => tutti.find((d) => d.nome === n) || tutti.find((d) => cognome(d.nome) === cognome(n) && iniziale(d.nome) === iniziale(n));
     const persona = (p) => {
       const nome = p.replace(/\s*\(.*\)\s*$/, "");
       const extra = p.slice(nome.length).trim();
-      return docenti.has(nome) ? '<a href="#/docente/' + slug(nome) + '" style="color:var(--brand);font-weight:500;text-decoration:underline;text-underline-offset:2px">' + esc(nome) + "</a>" + (extra ? " " + esc(extra) : "") : esc(p);
+      const doc = trova(nome);
+      return doc ? '<a href="#/docente/' + slug(doc.nome) + '" style="color:var(--brand);font-weight:500;text-decoration:underline;text-underline-offset:2px">' + esc(nome) + "</a>" + (extra ? " " + esc(extra) : "") : esc(p);
     };
     return testata("Consiglio di Corso di Studi", "Organigramma", "#/esplora") +
       '<section class="section"><div class="list">' +

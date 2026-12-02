@@ -405,5 +405,66 @@
    ],
    "pagina": "https://www.unipa.it/persone/docenti/l/fabio.loverde/"
   }
- ]
+ ],
+ "altri_docenti": [
+  {
+   "nome": "Giovanni Boscaino",
+   "ruolo": "Ricercatore (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "giovanni.boscaino@unipa.it",
+   "telefono": "+39 091 2389 5239",
+   "ricevimento": [
+    "Lunedì 12:00-14:00 · Dipartimento SEAS, Edificio 13, II piano, lato ascensore",
+    "Meglio concordare giorno e ora via email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/b/giovanni.boscaino/"
+  },
+  {
+   "nome": "Chiara Di Maria",
+   "ruolo": "Ricercatrice (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "chiara.dimaria@unipa.it",
+   "telefono": "",
+   "ricevimento": [
+    "Martedì 10:00-12:00 · stanza 222, II piano, Edificio 13",
+    "Giovedì 10:00-12:00 · stanza 222, II piano, Edificio 13"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/d/chiara.dimaria/"
+  },
+  {
+   "nome": "Francesca Di Salvo",
+   "ruolo": "Ricercatrice (STAT-01/A)",
+   "dipartimento": "Scienze Agrarie, Alimentari e Forestali",
+   "email": "francesca.disalvo@unipa.it",
+   "telefono": "+39 091 2389 5243",
+   "ricevimento": [
+    "Mercoledì 12:00-14:00 · Dipartimento SEAS, su prenotazione via email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/d/francesca.disalvo/"
+  },
+  {
+   "nome": "Mariantonietta Ruggieri",
+   "ruolo": "Professoressa associata (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "mariantonietta.ruggieri@unipa.it",
+   "telefono": "+39 091 2389 5368",
+   "ricevimento": [
+    "Martedì 10:00-12:00 · DSEAS (ex DSSM), II piano, stanza 18",
+    "Giovedì 10:00-12:00 · DSEAS (ex DSSM), II piano, stanza 18"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/r/mariantonietta.ruggieri/"
+  },
+  {
+   "nome": "Elli Vassiliadis",
+   "ruolo": "Ricercatrice (STAT-02/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "elli.vassiliadis@unipa.it",
+   "telefono": "+39 091 2389 5286",
+   "ricevimento": [
+    "Giovedì 12:00-14:00 · stanza della docente, II piano, sopra l'aula 2"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/v/elli.vassiliadis/"
+  }
+ ],
+ "nota_altri_docenti": "Docenti del Consiglio di Corso di Studi che non insegnano nella LM-82: servono per i link dell'organigramma e non compaiono nell'elenco Docenti. Schede copiate dall'app L-41."
 }
