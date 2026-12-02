@@ -1,0 +1,409 @@
+{
+ "fonte": "unipa.it, pagina Docenti del corso 2315 e schede personali",
+ "aggiornato": "2026-12-02",
+ "docenti": [
+  {
+   "nome": "Antonino Abbruzzo",
+   "ruolo": "Professore associato (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "antonino.abbruzzo@unipa.it",
+   "telefono": "+39 091 2389 5344",
+   "ricevimento": [
+    "Mercoledì 15:00-17:00 · Stanza 208, DSEAS"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/a/antonino.abbruzzo/"
+  },
+  {
+   "nome": "Giada Adelfio",
+   "ruolo": "Professoressa ordinaria (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "giada.adelfio@unipa.it",
+   "telefono": "+39 091 2389 5325",
+   "ricevimento": [
+    "Martedì 11:00-13:00 · ex DSSM, secondo piano",
+    "Giovedì 11:00-13:00 · ex DSSM, secondo piano"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/a/giada.adelfio/"
+  },
+  {
+   "nome": "Alessandro Albano",
+   "ruolo": "Ricercatore (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "alessandro.albano@unipa.it",
+   "telefono": "",
+   "ricevimento": [
+    "Martedì 15:00-17:00",
+    "Giovedì 15:00-17:00"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/a/alessandro.albano/"
+  },
+  {
+   "nome": "Massimo Attanasio",
+   "ruolo": "Professore ordinario (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "massimo.attanasio@unipa.it",
+   "telefono": "+39 091 2389 5301",
+   "ricevimento": [
+    "Mercoledì 10:00-12:00 · DSEAS, Edificio 13, studio 104"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/a/massimo.attanasio/"
+  },
+  {
+   "nome": "Luigi Augugliaro",
+   "ruolo": "Professore ordinario (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "luigi.augugliaro@unipa.it",
+   "telefono": "+39 091 2389 5242",
+   "ricevimento": [
+    "Lunedì 12:00-14:00 · Stanza 206"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/a/luigi.augugliaro/"
+  },
+  {
+   "nome": "Valerio Brizzolari",
+   "ruolo": "Professore associato (GIUR-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "valerio.brizzolari@unipa.it",
+   "telefono": "",
+   "ricevimento": [
+    "Martedì 10:00-10:45 · stanza 143, primo piano, Edificio 13",
+    "Contattare il docente con anticipo su Teams o per email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/b/valerio.brizzolari/"
+  },
+  {
+   "nome": "Stefano De Cantis",
+   "ruolo": "Professore ordinario (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "stefano.decantis@unipa.it",
+   "telefono": "+39 091 2389 5282",
+   "ricevimento": [
+    "Martedì 10:00-12:00 · in presenza o su Teams",
+    "Giovedì 10:00-12:00 · in presenza o su Teams",
+    "Da concordare e prenotare con il docente"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/d/stefano.decantis/"
+  },
+  {
+   "nome": "Marco La Cascia",
+   "ruolo": "Professore ordinario (IINF-05/A)",
+   "dipartimento": "Ingegneria",
+   "email": "marco.lacascia@unipa.it",
+   "telefono": "+39 091 2386 2630",
+   "ricevimento": [
+    "Lunedì 15:00-17:00 · Microsoft Teams, codice wztkv0u"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/l/marco.lacascia/"
+  },
+  {
+   "nome": "Iolanda Lo Cascio",
+   "ruolo": "Professoressa associata (ECON-05/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "iolanda.locascio@unipa.it",
+   "telefono": "+39 091 2389 5268",
+   "ricevimento": [
+    "Venerdì 10:00-12:00"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/l/iolanda.locascio/"
+  },
+  {
+   "nome": "Marcello Chiodi",
+   "ruolo": "Professore ordinario (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "marcello.chiodi@unipa.it",
+   "telefono": "+39 091 2389 5236",
+   "ricevimento": [
+    "Martedì 15:00-17:00 · stanza del docente, Edificio 13",
+    "Venerdì 12:00-13:00 · stanza del docente, Edificio 13"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/c/marcello.chiodi/"
+  },
+  {
+   "nome": "Andrea Cipollini",
+   "ruolo": "Professore ordinario (ECON-05/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "andrea.cipollini@unipa.it",
+   "telefono": "+39 091 2389 5336",
+   "ricevimento": [
+    "Giovedì 9:00-11:00 · Stanza 5.8, quinto piano, Edificio 13"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/c/andrea.cipollini/"
+  },
+  {
+   "nome": "Elisa Colletti",
+   "ruolo": "Ricercatrice (GIUR-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "elisa.colletti@unipa.it",
+   "telefono": "",
+   "ricevimento": [
+    "Venerdì 16:00-19:00 · su Teams",
+    "Meglio prenotare per email con anticipo anziché sul portale"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/c/elisa.colletti/"
+  },
+  {
+   "nome": "Maria Francesca Cracolici",
+   "ruolo": "Professoressa ordinaria (STAT-02/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "mariafrancesca.cracolici@unipa.it",
+   "telefono": "+39 091 2389 5342",
+   "ricevimento": [
+    "Lunedì 15:00-16:30 · online su Teams"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/c/maria_francesca.cracolici/"
+  },
+  {
+   "nome": "Nicoletta D'Angelo",
+   "ruolo": "Ricercatrice (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "nicoletta.dangelo@unipa.it",
+   "telefono": "",
+   "ricevimento": [
+    "Lunedì 11:00-13:00 · Stanza 222",
+    "Mercoledì 11:00-13:00 · Stanza 222"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/d/nicoletta.dangelo/"
+  },
+  {
+   "nome": "Pierluigi Gallo",
+   "ruolo": "Professore associato (IINF-05/A)",
+   "dipartimento": "Ingegneria",
+   "email": "pierluigi.gallo@unipa.it",
+   "telefono": "+39 091 2386 0274",
+   "ricevimento": [
+    "Venerdì 15:00-17:00 · Ufficio del docente"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/g/pierluigi.gallo/"
+  },
+  {
+   "nome": "Vincenzo Giuseppe Genova",
+   "ruolo": "Ricercatore (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "vincenzogiuseppe.genova@unipa.it",
+   "telefono": "+39 091 2389 5296",
+   "ricevimento": [
+    "Lunedì 15:00-17:00 · studio 207, II piano",
+    "Meglio concordare giorno e ora via email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/g/vincenzogiuseppe.genova/"
+  },
+  {
+   "nome": "Ornella Giambalvo",
+   "ruolo": "Professoressa ordinaria (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "ornella.giambalvo@unipa.it",
+   "telefono": "+39 091 2389 5346",
+   "ricevimento": [
+    "Martedì 10:00-12:00 e mercoledì 12:00-13:00",
+    "La prenotazione online è sospesa: per un appuntamento scrivere a ornella.giambalvo@unipa.it"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/g/ornella.giambalvo/"
+  },
+  {
+   "nome": "Simone Giansante",
+   "ruolo": "Professore associato (STAT-04/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "simone.giansante@unipa.it",
+   "telefono": "+39 091 2389 5314",
+   "ricevimento": [
+    "Martedì 10:00-12:00 · dSEAS, primo piano, stanza 105"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/g/simone.giansante/"
+  },
+  {
+   "nome": "Gabriella Levanti",
+   "ruolo": "Professoressa associata (ECON-07/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "gabriella.levanti@unipa.it",
+   "telefono": "+39 091 2389 5206",
+   "ricevimento": [
+    "Mercoledì 9:25-10:55 · stanza 4.12, IV piano, Edificio 13, o su Teams (codice onaopkm)",
+    "Prenotazione obbligatoria dalla pagina del docente, indicando se in presenza o online"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/l/gabriella.levanti/"
+  },
+  {
+   "nome": "Angelo Mineo",
+   "ruolo": "Professore ordinario (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "angelo.mineo@unipa.it",
+   "telefono": "+39 091 2389 5300",
+   "ricevimento": [
+    "Martedì 15:00-17:00 · Dipartimento SEAS, secondo piano, stanza 214",
+    "Venerdì 12:00-14:00 · Dipartimento SEAS, secondo piano, stanza 214"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/m/angelo.mineo/"
+  },
+  {
+   "nome": "Vito Muggeo",
+   "ruolo": "Professore ordinario (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "vito.muggeo@unipa.it",
+   "telefono": "+39 091 2389 5240",
+   "ricevimento": [
+    "Martedì 10:00-12:00 · stanza 217, II piano"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/m/vito.muggeo/"
+  },
+  {
+   "nome": "Alessandra De Paola",
+   "ruolo": "Professoressa ordinaria (IINF-05/A)",
+   "dipartimento": "Ingegneria",
+   "email": "alessandra.depaola@unipa.it",
+   "telefono": "+39 091 2386 2604",
+   "ricevimento": [
+    "Venerdì 15:00-16:00 · Edificio 6, prima scala, 3° piano"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/d/alessandra.depaola/"
+  },
+  {
+   "nome": "Davide Piacentino",
+   "ruolo": "Professore ordinario (STAT-02/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "davide.piacentino@unipa.it",
+   "telefono": "+39 091 2389 5230",
+   "ricevimento": [
+    "Martedì 10:00-12:00 · Edificio 13, II piano, stanza 85",
+    "Contattare il docente per email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/p/davide.piacentino/"
+  },
+  {
+   "nome": "Roberto Pirrone",
+   "ruolo": "Professore ordinario (IINF-05/A)",
+   "dipartimento": "Ingegneria",
+   "email": "roberto.pirrone@unipa.it",
+   "telefono": "+39 091 2386 2625",
+   "ricevimento": [
+    "Martedì 12:00-13:00 · studio del docente o Laboratorio di Interazione Uomo-Macchina, Edificio 6a, terzo piano",
+    "Mercoledì 10:00-11:00 · stesso luogo"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/p/roberto.pirrone/"
+  },
+  {
+   "nome": "Liliana Lo Presti",
+   "ruolo": "Professoressa associata (IINF-05/A)",
+   "dipartimento": "Ingegneria",
+   "email": "liliana.lopresti@unipa.it",
+   "telefono": "+39 091 2389 9526",
+   "ricevimento": [
+    "Martedì 16:00-17:00 · luogo da concordare via email, preferibilmente su Teams"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/l/liliana.lopresti/"
+  },
+  {
+   "nome": "Marcella Romeo",
+   "ruolo": "Professoressa associata (ANGL-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "marcella.romeo@unipa.it",
+   "telefono": "+39 091 2389 5298",
+   "ricevimento": [
+    "Martedì 9:00-10:00 · Stanza 203, Edificio 13",
+    "Venerdì 9:00-10:00 · Stanza 203, Edificio 13",
+    "Per il ricevimento online scrivere alla docente per email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/r/marcella.romeo/"
+  },
+  {
+   "nome": "Giuseppe Sanfilippo",
+   "ruolo": "Professore ordinario (MATH-03/B)",
+   "dipartimento": "Matematica e Informatica",
+   "email": "giuseppe.sanfilippo@unipa.it",
+   "telefono": "+39 091 2389 5317",
+   "ricevimento": [
+    "Giovedì 9:00-11:00 · DMI, via Archirafi 34, II piano, stanza 213",
+    "Prenotare via email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/s/giuseppe.sanfilippo/"
+  },
+  {
+   "nome": "Enzo Scannella",
+   "ruolo": "Professore ordinario (ECON-09/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "enzo.scannella@unipa.it",
+   "telefono": "+39 091 2389 5305",
+   "ricevimento": [
+    "Martedì 9:00-12:00 · Dipartimento SEAS, Edificio 13, 4° piano, stanza 4.13"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/s/enzo.scannella/"
+  },
+  {
+   "nome": "Mariangela Sciandra",
+   "ruolo": "Professoressa associata (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "mariangela.sciandra@unipa.it",
+   "telefono": "+39 091 2389 5235",
+   "ricevimento": [
+    "Mercoledì 12:00-14:00 · DSEAS, II piano"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/s/mariangela.sciandra/"
+  },
+  {
+   "nome": "Andrea Simonetti",
+   "ruolo": "Ricercatore (STAT-04/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "andrea.simonetti01@unipa.it",
+   "telefono": "",
+   "ricevimento": [
+    "Martedì 16:00-18:00 · Edificio 13, I piano"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/s/andrea.simonetti01/"
+  },
+  {
+   "nome": "Irene Siragusa",
+   "ruolo": "Docente a contratto",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "irene.siragusa02@unipa.it",
+   "telefono": "",
+   "ricevimento": [],
+   "pagina": "https://www.unipa.it/persone/docenti/s/irene.siragusa02/"
+  },
+  {
+   "nome": "Gianluca Sottile",
+   "ruolo": "Professore associato (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "gianluca.sottile@unipa.it",
+   "telefono": "+39 091 2389 5291",
+   "ricevimento": [
+    "Martedì 14:00-16:00 · Stanza del docente"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/s/gianluca.sottile/"
+  },
+  {
+   "nome": "Michele Tumminello",
+   "ruolo": "Professore ordinario (STAT-04/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "michele.tumminello@unipa.it",
+   "telefono": "+39 091 2389 5354",
+   "ricevimento": [
+    "Lunedì 14:00-16:00 · primo piano, ex DSSM",
+    "Martedì 14:00-16:00 · primo piano, ex DSSM"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/t/michele.tumminello/"
+  },
+  {
+   "nome": "Erasmo Vassallo",
+   "ruolo": "Professore associato (STAT-02/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "erasmo.vassallo@unipa.it",
+   "telefono": "+39 091 2386 4709",
+   "ricevimento": [
+    "Martedì 10:00-11:00 · ufficio",
+    "Mercoledì 12:00-13:00 · ufficio",
+    "Venerdì 10:00-11:00 · ufficio"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/v/erasmo.vassallo/"
+  },
+  {
+   "nome": "Fabio Massimo Lo Verde",
+   "ruolo": "Professore ordinario (GSPS-05/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "fabio.loverde@unipa.it",
+   "telefono": "+39 091 2389 5233",
+   "ricevimento": [
+    "Mercoledì 10:00-11:30 · Dipartimento SEAS, Edificio 13, primo piano, stanza 115"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/l/fabio.loverde/"
+  }
+ ]
+}

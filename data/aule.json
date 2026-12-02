@@ -1,0 +1,118 @@
+{
+ "aule": [
+  {
+   "nome": "Aula 1 - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula 4 - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula 5 \"Miranda Cuffaro\" - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula 6 - Informatica - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Aula informatica"
+  },
+  {
+   "nome": "Aula \"Antonino Mineo\" - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula B -1 - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Piano -1"
+  },
+  {
+   "nome": "Aula Informatica - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Aula informatica"
+  },
+  {
+   "nome": "Aula Informatica ex DSSM - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Aula informatica (ex DSSM)"
+  },
+  {
+   "nome": "Aula SEAS 1 - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula SEAS 4 - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula SEAS 5 - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Nuova Aula Informatica - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Aula informatica"
+  },
+  {
+   "nome": "A210 - Manlio Mangia - E.6",
+   "edificio": "Edificio 6",
+   "indirizzo": "Viale delle Scienze, Edificio 6, 90128 Palermo",
+   "note": "Ingegneria"
+  },
+  {
+   "nome": "A310 - E.6",
+   "edificio": "Edificio 6",
+   "indirizzo": "Viale delle Scienze, Edificio 6, 90128 Palermo",
+   "note": "Ingegneria"
+  },
+  {
+   "nome": "A320 - E.6",
+   "edificio": "Edificio 6",
+   "indirizzo": "Viale delle Scienze, Edificio 6, 90128 Palermo",
+   "note": "Ingegneria"
+  },
+  {
+   "nome": "F220 - Giuseppe Damiani Almeyda - E.8",
+   "edificio": "Edificio 8",
+   "indirizzo": "Viale delle Scienze, Edificio 8, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "T220 - E.9",
+   "edificio": "Edificio 9",
+   "indirizzo": "Viale delle Scienze, Edificio 9, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula Multimediale A - E.19",
+   "edificio": "Edificio 19",
+   "indirizzo": "Viale delle Scienze, Edificio 19, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Stanza Docente",
+   "edificio": "",
+   "indirizzo": "",
+   "note": "Lezione nello studio del docente"
+  }
+ ]
+}

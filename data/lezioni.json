@@ -1,0 +1,8677 @@
+{
+ "anno_accademico": "2026/2027",
+ "lezioni": [
+  {
+   "anno": 1,
+   "data": "2026-09-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-21",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-21",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-21",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-22",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-22",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-22",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-22",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-22",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-23",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-23",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-24",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-24",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-24",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-24",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-24",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-25",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-25",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-25",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-25",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-25",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-25",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-25",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-25",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-28",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-28",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-28",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-29",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-29",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-29",
+   "inizio": "11:00",
+   "fine": "13:30",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-29",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-29",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-01",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-01",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-01",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-02",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-02",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-02",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-02",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-02",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-05",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-05",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-05",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "11:00",
+   "fine": "13:30",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-06",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-07",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-07",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-07",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "09:00",
+   "fine": "10:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-09",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-09",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-09",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-09",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-09",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-12",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-12",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-12",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-12",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-12",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-12",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-12",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-12",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "11:00",
+   "fine": "13:30",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 4 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-16",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-16",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-16",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-19",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-19",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-20",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-20",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "11:00",
+   "fine": "13:30",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-20",
+   "inizio": "14:00",
+   "fine": "15:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-20",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 4 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-23",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-23",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "12:00",
+   "fine": "13:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-26",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-26",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "11:00",
+   "fine": "13:30",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "14:00",
+   "fine": "15:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 4 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "09:00",
+   "fine": "10:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-30",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-02",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-02",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "11:00",
+   "fine": "13:30",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "14:00",
+   "fine": "15:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 4 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-06",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-06",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-06",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-06",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-11",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Disegno delle Indagini Sociali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Stanza Docente"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-19",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-19",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-20",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-20",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-20",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-23",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-23",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula SEAS 4 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "14:00",
+   "fine": "15:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "17:00",
+   "fine": "18:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 4 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "12:30",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-26",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-26",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Data Mining",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-27",
+   "inizio": "09:00",
+   "fine": "10:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-27",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-27",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-30",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-30",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "14:00",
+   "fine": "15:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "17:00",
+   "fine": "18:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 4 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-02",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-03",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-04",
+   "inizio": "09:00",
+   "fine": "10:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-04",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-04",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-04",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-04",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-07",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-07",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-08",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-09",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-09",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-10",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-10",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-10",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-11",
+   "inizio": "09:00",
+   "fine": "10:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-11",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-11",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-11",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-11",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-11",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-11",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-11",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-11",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-11",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-14",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-14",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "14:00",
+   "fine": "15:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "17:00",
+   "fine": "18:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 4 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Survey Methodology",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "S. De Cantis"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-17",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-17",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-17",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Non Parametric Statistics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Topics in Macro and Financial Econometrics",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "A. Cipollini"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-17",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
+   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Multimediale A - E.19"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-18",
+   "inizio": "09:00",
+   "fine": "10:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-18",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-18",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models for Volatility in Finance",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-18",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Networks e Ottimizzazione",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Stochastic Processes",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Adelfio"
+   ],
+   "aula": "Aula SEAS 5 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli Statistici",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Biostatistica Avanzata",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Machine Learning",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Sottile"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-21",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-21",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Statistical Learning for High Dimensional Data",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "L. Augugliaro"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Advanced English",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Romeo"
+   ],
+   "aula": "Aula SEAS 1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Economia e Gestione delle Imprese",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Levanti"
+   ],
+   "aula": "Aula 1 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistical Models",
+   "corso_integrato": "Statistical Models and Machine Learning C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Chiodi"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-22",
+   "inizio": "14:00",
+   "fine": "15:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Algoritmi e Strutture Dati",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "L. Lo Presti"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-22",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-22",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Processi Stocastici",
+   "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
+   "cfu": 6,
+   "docenti": [
+    "N. D'Angelo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "17:00",
+   "fine": "19:00",
+   "insegnamento": "Risk Management",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "E. Scannella"
+   ],
+   "aula": "Aula 4 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2027-01-07",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2027-01-08",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2027-01-08",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2027-01-12",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "T220 - E.9"
+  },
+  {
+   "anno": 1,
+   "data": "2027-01-13",
+   "inizio": "11:00",
+   "fine": "14:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2027-01-13",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2027-01-14",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Elaborazione del Linguaggio Naturale",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "R. Pirrone"
+   ],
+   "aula": "A310 - E.6"
+  },
+  {
+   "anno": 1,
+   "data": "2027-01-15",
+   "inizio": "09:00",
+   "fine": "11:00",
+   "insegnamento": "Tecnologie per i Big Data",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. La Cascia"
+   ],
+   "aula": "A320 - E.6"
+  },
+  {
+   "anno": 2,
+   "data": "2027-01-15",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Cybersecurity",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "P. Gallo"
+   ],
+   "aula": "A210 - Manlio Mangia - E.6"
+  }
+ ],
+ "aggiornato": "2026-12-02 13:46"
+}
