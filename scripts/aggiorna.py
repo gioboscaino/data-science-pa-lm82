@@ -159,7 +159,7 @@ def scarica_esami(anni_per_insegnamento):
                 if t.lower().startswith("presidente"):
                     presidente = t.split(":", 1)[1].strip()
                     presidente = re.sub(r"\s*\(.*?\)\s*$", "", presidente)
-                    presidente = titolo(presidente)
+                    presidente = nome_docente(presidente)
             for art in b.select("article.course-item"):
                 det = art.select_one("div.details")
                 quando = testo(det.select_one("div.col-md-2"))
