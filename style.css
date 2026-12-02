@@ -134,3 +134,7 @@ a.card:active, button.card:active { background: var(--brand-softer); }
 .tabbar a.on svg { fill: var(--brand-soft); }
 
 .avviso { margin: 12px 20px 0; padding: 10px 12px; border-radius: 12px; background: var(--brand-softer); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; }
+
+/* scelta del percorso: due pulsanti affiancati della stessa larghezza */
+.chips.duo { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
+.chips.duo .chip { white-space: normal; text-align: center; line-height: 1.25; }

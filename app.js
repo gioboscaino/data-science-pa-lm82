@@ -55,7 +55,7 @@
   };
 
   /* ---------- dati ---------- */
-  const D = { lezioni: [], esami: [], docenti: [], aule: [], rappresentanti: {}, organigramma: {}, info: {}, agg: {} };
+  const D = { lezioni: [], esami: [], docenti: [], aule: [], rappresentanti: {}, organigramma: {}, info: {}, percorsi: {}, agg: {} };
 
   async function carica(nome) {
     try {
@@ -66,8 +66,8 @@
   }
 
   async function caricaTutto() {
-    const [lez, esa, doc, aul, rap, org, info] = await Promise.all(
-      ["lezioni", "esami", "docenti", "aule", "rappresentanti", "organigramma", "info"].map(carica));
+    const [lez, esa, doc, aul, rap, org, info, per] = await Promise.all(
+      ["lezioni", "esami", "docenti", "aule", "rappresentanti", "organigramma", "info", "percorsi"].map(carica));
     D.lezioni = (lez && lez.lezioni) || [];
     D.annoAccademico = lez && lez.anno_accademico;
     D.esami = (esa && esa.esami) || [];
@@ -76,6 +76,7 @@
     D.rappresentanti = rap || {};
     D.organigramma = org || {};
     D.info = info || {};
+    D.percorsi = per || {};
     D.agg = { lezioni: lez && lez.aggiornato, esami: esa && esa.aggiornato };
   }
 
@@ -106,6 +107,50 @@
   }
 
   function annoScelto() { return store.get("anno", 1); }
+
+  /* ---------- percorsi (curricula) ---------- */
+  // "msds" = Metodi Statistici e Data Science, "dss" = Data Science and Statistics; null = non ancora scelto
+  function percorsoScelto() { return store.get("percorso", null); }
+  function listaPercorsi() { return D.percorsi.percorsi || []; }
+  function nomePercorso(id) { const p = listaPercorsi().find((x) => x.id === id); return p ? p.nome : ""; }
+  const norm = (s) => (s || "").toLowerCase().replace(/non attiva/g, "").replace(/c\.i\./g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  function percorsiDi(nomi, anni) {
+    const mappa = D.percorsi.insegnamenti || {};
+    for (const a of anni) {
+      const m = mappa[String(a)] || {};
+      for (const n of nomi) { const k = norm(n); if (k && m[k]) return m[k]; }
+    }
+    return null; // insegnamento non presente nel piano: lo si mostra a tutti
+  }
+  function lezioneNelPercorso(l, perc) {
+    if (!perc) return true;
+    const altro = l.anno === 1 ? 2 : 1;
+    const p = percorsiDi([l.corso_integrato, l.insegnamento], [l.anno, altro]);
+    return !p || p.includes(perc);
+  }
+  function esameNelPercorso(e, perc) {
+    if (!perc) return true;
+    const mappa = D.percorsi.insegnamenti || {};
+    const k = norm(e.insegnamento);
+    const tutti = [].concat((mappa["1"] || {})[k] || [], (mappa["2"] || {})[k] || []);
+    return !tutti.length || tutti.includes(perc);
+  }
+
+  function chipsPercorso() {
+    const sel = percorsoScelto();
+    const lista = listaPercorsi();
+    if (!lista.length) return "";
+    return '<div class="chips tight duo">' + lista.map((p) => '<button class="chip small' + (sel === p.id ? " on" : "") + '" data-percorso="' + esc(p.id) + '">' + esc(p.nome) + "</button>").join("") + "</div>";
+  }
+
+  function sceltaPercorso() {
+    const lista = listaPercorsi();
+    if (!lista.length || percorsoScelto()) return "";
+    return '<div class="card" style="margin:16px 20px 0;background:var(--brand-softer);border-color:var(--brand-soft)">' +
+      '<span class="tag">Il tuo percorso</span>' +
+      '<p style="margin-top:8px">Scegli il percorso che segui: l\'app ti mostrerà solo le lezioni e gli esami di quel percorso e lo ricorderà le prossime volte. Potrai cambiarlo quando vuoi.</p>' +
+      '<div class="list" style="margin-top:10px">' + lista.map((p) => '<button class="btn" data-percorso="' + esc(p.id) + '">' + esc(p.nome) + "</button>").join("") + "</div></div>";
+  }
   function preferiti() { return store.get("preferiti", []); }
   function isPreferito(c) { return preferiti().includes(chiaveCorso(c)); }
   function togglePreferito(c) {
@@ -132,8 +177,8 @@
   }
 
   function prossimaLezione(anno) {
-    const t = iso(oggi()), h = ora();
-    return D.lezioni.find((l) => l.anno === anno && (l.data > t || (l.data === t && l.fine > h))) || null;
+    const t = iso(oggi()), h = ora(), perc = percorsoScelto();
+    return D.lezioni.find((l) => l.anno === anno && lezioneNelPercorso(l, perc) && (l.data > t || (l.data === t && l.fine > h))) || null;
   }
 
   function linkOffweb(anno) {
@@ -216,7 +261,7 @@
     const links = (D.info.link_utili || []);
 
     return '<header class="top"><div><div class="eyebrow">LM-82 e LM-Data - Statistica e Data Science</div><h1>' + saluto + "</h1></div></header>" +
-      chipsAnno(anno) + hero +
+      chipsAnno(anno) + (percorsoScelto() ? chipsPercorso() : "") + sceltaPercorso() + hero +
       '<div class="tiles">' +
       '<a class="tile" href="#/docenti"><span class="ic">' + I.cap + "</span>Docenti</a>" +
       '<a class="tile" href="#/aule"><span class="ic">' + I.pin + "</span>Aule</a>" +
@@ -241,7 +286,8 @@
     const lun = statoOrari.settimana;
     const ven = piuGiorni(lun, 4);
     const giorni = [1, 2, 3, 4, 5].map((g) => iso(piuGiorni(lun, g - 1)));
-    const lez = D.lezioni.filter((l) => l.anno === anno && l.data >= giorni[0] && l.data <= giorni[4]);
+    const perc = percorsoScelto();
+    const lez = D.lezioni.filter((l) => l.anno === anno && lezioneNelPercorso(l, perc) && l.data >= giorni[0] && l.data <= giorni[4]);
     const sel = statoOrari.giorno; // 0 = tutta la settimana
     const titoloSett = lun.getDate() + " " + MESI_BREVI[lun.getMonth()] + " – " + ven.getDate() + " " + MESI_BREVI[ven.getMonth()];
     const corrente = iso(lunedi(oggi())) === iso(lun);
@@ -266,7 +312,7 @@
     if (!corpo) corpo = vuoto(lez.length || sel !== 0 ? "Nessuna lezione in questo giorno." : "Nessuna lezione in calendario in questa settimana.");
 
     return testata(anno + "° anno · " + (D.annoAccademico ? "a.a. " + D.annoAccademico : "orario"), "Orari") +
-      chipsAnno(anno) +
+      chipsAnno(anno) + chipsPercorso() +
       '<div class="weeknav"><button data-sett="-1" aria-label="Settimana precedente">' + I.left + '</button><div class="wk">' + esc(titoloSett) +
       "<small>" + (corrente ? "Questa settimana" : '<a href="#" data-sett="0" style="color:var(--brand);font-weight:700">Torna a oggi</a>') + '</small></div><button data-sett="1" aria-label="Settimana successiva">' + I.right + "</button></div>" +
       chipsG + '<section class="section"><div class="list">' + corpo + "</div></section>" +
@@ -298,6 +344,7 @@
     const lista = D.esami.filter((e) =>
       e.data >= t &&
       esameDellAnno(e, statoEsami.anno) &&
+      esameNelPercorso(e, percorsoScelto()) &&
       (!q || (e.insegnamento + " " + e.presidente).toLowerCase().includes(q)));
     let corpo = "", mese = "";
     for (const e of lista) {
@@ -307,7 +354,7 @@
     }
     if (!corpo) corpo = vuoto(D.esami.length ? "Nessun appello trovato." : "Il calendario degli esami non è ancora disponibile.");
     return testata("Calendario appelli", "Esami", "#/esplora") +
-      chipsAnno(statoEsami.anno, true) +
+      chipsAnno(statoEsami.anno, true) + chipsPercorso() +
       '<label class="search">' + I.search + '<input type="search" id="q" placeholder="Cerca un insegnamento o un docente" value="' + esc(statoEsami.q) + '"></label>' +
       '<p class="avviso">Il calendario degli esami può subire variazioni. Controlla sempre la prenotazione e gli avvisi sull\'app UniPa dello studente.</p>' +
       '<section class="section"><div class="list">' + corpo + "</div></section>" +
@@ -520,13 +567,15 @@
   }
 
   view.addEventListener("click", (ev) => {
-    const b = ev.target.closest("[data-anno],[data-giorno],[data-sett],[data-star],[data-passati]");
+    const b = ev.target.closest("[data-anno],[data-percorso],[data-giorno],[data-sett],[data-star],[data-passati]");
     if (!b) return;
     ev.preventDefault();
     if (b.dataset.anno !== undefined) {
       const a = Number(b.dataset.anno);
       if ((location.hash || "").startsWith("#/esami")) statoEsami.anno = a;
       else store.set("anno", a);
+    } else if (b.dataset.percorso !== undefined) {
+      store.set("percorso", b.dataset.percorso);
     } else if (b.dataset.giorno !== undefined) {
       statoOrari.giorno = Number(b.dataset.giorno);
     } else if (b.dataset.sett !== undefined) {

@@ -1,0 +1,170 @@
+{
+ "fonte": "https://www.unipa.it/dipartimenti/seas/cds/statisticaedatascience2315/?pagina=insegnamenti",
+ "anno_accademico": "2026/2027",
+ "percorsi": [
+  {
+   "id": "msds",
+   "nome": "Metodi Statistici e Data Science",
+   "breve": "Metodi Statistici"
+  },
+  {
+   "id": "dss",
+   "nome": "Data Science and Statistics",
+   "breve": "Data Science and Statistics"
+  }
+ ],
+ "insegnamenti": {
+  "1": {
+   "advanced models for complex data": [
+    "dss"
+   ],
+   "advanced survival analysis": [
+    "dss"
+   ],
+   "analisi di rischio": [
+    "msds"
+   ],
+   "bayesian statistics for sports data analysis": [
+    "dss"
+   ],
+   "analisi per big data": [
+    "msds"
+   ],
+   "big data analytics": [
+    "dss"
+   ],
+   "big data tools": [
+    "dss"
+   ],
+   "tecnologie per i big data": [
+    "msds"
+   ],
+   "cloud computing": [
+    "dss"
+   ],
+   "data and text mining": [
+    "dss"
+   ],
+   "data protection": [
+    "dss"
+   ],
+   "disegno delle indagini sociali": [
+    "msds"
+   ],
+   "metodi per la valutaz dei servizi e controllo statist della qualità": [
+    "msds"
+   ],
+   "modelli non parametrici e statistica bayesiana": [
+    "msds"
+   ],
+   "modelli statistici e data mining": [
+    "msds"
+   ],
+   "non parametric statistics": [
+    "dss"
+   ],
+   "processi stocastici e reti stocastiche": [
+    "msds"
+   ],
+   "programmazione avanzata in r con applicazioni in bioinformatica": [
+    "msds"
+   ],
+   "protezione dati personali": [
+    "msds"
+   ],
+   "statistical models and machine learning": [
+    "dss"
+   ],
+   "stochastic processes": [
+    "dss"
+   ]
+  },
+  "2": {
+   "advanced english": [
+    "msds"
+   ],
+   "advanced survival analysis": [
+    "msds"
+   ],
+   "algoritmi e strutture dati": [
+    "msds"
+   ],
+   "analisi dei dati territoriali ed ambientali": [
+    "msds"
+   ],
+   "analisi statistica dei comportamenti economici": [
+    "msds"
+   ],
+   "biostatistica avanzata": [
+    "msds"
+   ],
+   "cloud computing": [
+    "msds"
+   ],
+   "cybersecurity": [
+    "dss"
+   ],
+   "data science for marketing decisions": [
+    "dss"
+   ],
+   "economia e gestione delle imprese": [
+    "msds"
+   ],
+   "elaborazione del linguaggio naturale": [
+    "msds"
+   ],
+   "internet": [
+    "msds"
+   ],
+   "internet of things": [
+    "dss"
+   ],
+   "mathematics for economics and finance": [
+    "dss",
+    "msds"
+   ],
+   "metodi numerici per la valutazione dei titoli derivati": [
+    "msds"
+   ],
+   "metodi statistici per l analisi economica e sociale": [
+    "msds"
+   ],
+   "modelli statistici per dati complessi": [
+    "msds"
+   ],
+   "networks and high dimensional data analysis": [
+    "dss"
+   ],
+   "performance statistics and statistical models in finance": [
+    "dss"
+   ],
+   "programmazione": [
+    "msds"
+   ],
+   "risk management": [
+    "dss"
+   ],
+   "sociologia": [
+    "msds"
+   ],
+   "statistical learning for high dimensional data": [
+    "msds"
+   ],
+   "statistical machine learning": [
+    "msds"
+   ],
+   "statistical models for volatility in finance": [
+    "msds"
+   ],
+   "survey methodology": [
+    "dss"
+   ],
+   "topics in macro and financial econometrics": [
+    "dss"
+   ],
+   "uncertain reasoning and probability": [
+    "msds"
+   ]
+  }
+ }
+}
