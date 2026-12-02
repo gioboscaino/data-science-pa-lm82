@@ -1,16 +1,17 @@
 {
  "link_utili": [
   {
-   "titolo": "App della triennale L-41",
-   "url": "https://gioboscaino.github.io/data-science-pa/"
-  },
-  {
    "titolo": "Dipartimento SEAS",
    "url": "https://seas.unipa.it"
   },
   {
    "titolo": "Università di Palermo",
    "url": "https://www.unipa.it"
+  },
+  {
+   "titolo": "App della triennale L-41",
+   "url": "https://gioboscaino.github.io/data-science-pa/",
+   "nascondi_url": true
   }
  ],
  "social": [
