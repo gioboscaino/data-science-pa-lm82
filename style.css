@@ -138,3 +138,8 @@ a.card:active, button.card:active { background: var(--brand-softer); }
 /* scelta del percorso: due pulsanti affiancati della stessa larghezza */
 .chips.duo { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
 .chips.duo .chip { white-space: normal; text-align: center; line-height: 1.25; }
+
+/* mappa dSEAS */
+.meta a.aula-map { display: inline-flex; align-items: center; gap: 6px; color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.mappa-dove { margin: 0; padding: 12px 20px 10px; color: var(--ink-2); font-size: 14px; }
+iframe.mappa { display: block; width: calc(100% - 24px); margin: 0 12px; height: calc(100dvh - 190px); min-height: 460px; border: 0; border-radius: 16px; background: #eef3f6; }
