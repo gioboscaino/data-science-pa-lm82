@@ -6218,19 +6218,6 @@
   {
    "anno": 2,
    "data": "2026-11-26",
-   "inizio": "15:00",
-   "fine": "17:00",
-   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
-   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
-   "cfu": 6,
-   "docenti": [
-    "V. Genova"
-   ],
-   "aula": "Aula Multimediale A - E.19"
-  },
-  {
-   "anno": 2,
-   "data": "2026-11-26",
    "inizio": "17:00",
    "fine": "19:00",
    "insegnamento": "Risk Management",
@@ -7659,6 +7646,19 @@
    "aula": "F220 - Giuseppe Damiani Almeyda - E.8"
   },
   {
+   "anno": 1,
+   "data": "2026-12-14",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula \"Antonino Mineo\" - E.13"
+  },
+  {
    "anno": 2,
    "data": "2026-12-14",
    "inizio": "15:00",
@@ -7670,32 +7670,6 @@
     "D. Piacentino"
    ],
    "aula": "Aula Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-15",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
-   "cfu": 6,
-   "docenti": [
-    "L. Augugliaro"
-   ],
-   "aula": "Aula 6 - Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-15",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "L. Augugliaro"
-   ],
-   "aula": "Aula 6 - Informatica - E.13"
   },
   {
    "anno": 2,
@@ -7715,11 +7689,11 @@
    "data": "2026-12-15",
    "inizio": "10:00",
    "fine": "12:00",
-   "insegnamento": "Text Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
-   "cfu": 3,
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
    "docenti": [
-    "A. Albano"
+    "I. Siragusa"
    ],
    "aula": "Nuova Aula Informatica - E.13"
   },
@@ -7780,19 +7754,6 @@
    "data": "2026-12-15",
    "inizio": "15:00",
    "fine": "17:00",
-   "insegnamento": "Big Data Tools",
-   "corso_integrato": "Big Data C.I.",
-   "cfu": 6,
-   "docenti": [
-    "I. Siragusa"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
-  },
-  {
-   "anno": 1,
-   "data": "2026-12-15",
-   "inizio": "15:00",
-   "fine": "17:00",
    "insegnamento": "Processi Stocastici",
    "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
    "cfu": 6,
@@ -7800,6 +7761,19 @@
     "N. D'Angelo"
    ],
    "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "15:00",
+   "fine": "17:00",
+   "insegnamento": "Text Mining",
+   "corso_integrato": "Data and Text Mining C.I.",
+   "cfu": 3,
+   "docenti": [
+    "A. Albano"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
   },
   {
    "anno": 2,
@@ -7813,19 +7787,6 @@
     "P. Gallo"
    ],
    "aula": "T220 - E.9"
-  },
-  {
-   "anno": 1,
-   "data": "2026-12-15",
-   "inizio": "17:00",
-   "fine": "18:00",
-   "insegnamento": "Big Data Tools",
-   "corso_integrato": "Big Data C.I.",
-   "cfu": 6,
-   "docenti": [
-    "I. Siragusa"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
   },
   {
    "anno": 2,
@@ -7852,32 +7813,6 @@
     "A. Albano"
    ],
    "aula": "Nuova Aula Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-16",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
-   "cfu": 6,
-   "docenti": [
-    "L. Augugliaro"
-   ],
-   "aula": "Aula 6 - Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-16",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "L. Augugliaro"
-   ],
-   "aula": "Aula 6 - Informatica - E.13"
   },
   {
    "anno": 1,
@@ -8142,19 +8077,6 @@
   {
    "anno": 2,
    "data": "2026-12-17",
-   "inizio": "15:00",
-   "fine": "17:00",
-   "insegnamento": "Metodi Statistici per la Costruzione di Indicatori",
-   "corso_integrato": "Metodi Statistici per l'Analisi Economica e Sociale C.I.",
-   "cfu": 6,
-   "docenti": [
-    "V. Genova"
-   ],
-   "aula": "Aula Multimediale A - E.19"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-17",
    "inizio": "17:00",
    "fine": "19:00",
    "insegnamento": "Risk Management",
@@ -8374,6 +8296,19 @@
    "aula": "Aula Informatica ex DSSM - E.13"
   },
   {
+   "anno": 1,
+   "data": "2026-12-21",
+   "inizio": "14:00",
+   "fine": "18:00",
+   "insegnamento": "Big Data Tools",
+   "corso_integrato": "Big Data C.I.",
+   "cfu": 6,
+   "docenti": [
+    "I. Siragusa"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
    "anno": 2,
    "data": "2026-12-21",
    "inizio": "14:00",
@@ -8398,32 +8333,6 @@
     "D. Piacentino"
    ],
    "aula": "Aula Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-22",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
-   "cfu": 6,
-   "docenti": [
-    "L. Augugliaro"
-   ],
-   "aula": "Aula 6 - Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-22",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "L. Augugliaro"
-   ],
-   "aula": "Aula 6 - Informatica - E.13"
   },
   {
    "anno": 1,
@@ -8673,5 +8582,5 @@
    "aula": "A210 - Manlio Mangia - E.6"
   }
  ],
- "aggiornato": "2026-12-02 13:46"
+ "aggiornato": "2026-12-04 16:17"
 }
