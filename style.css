@@ -168,3 +168,8 @@ iframe.mappa { display: block; width: calc(100% - 24px); margin: 0 12px; height:
 .top .ricarica svg { width: 20px; height: 20px; }
 .top .ricarica.gira svg { animation: gira .8s linear infinite; }
 @keyframes gira { to { transform: rotate(360deg); } }
+/* LM-82: pulsante più piccolo e fuori dal flusso, così la scritta in alto resta su una riga */
+.top .ricarica { position: absolute; right: 20px; bottom: 16px; width: 34px; height: 34px; margin: 0; }
+.top .ricarica svg { width: 17px; height: 17px; }
+.top .eyebrow { letter-spacing: .05em; }
+.top h1 { padding-right: 44px; }
