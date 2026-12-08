@@ -140,7 +140,7 @@ a.card:active, button.card:active { background: var(--brand-softer); }
 .chips.duo .chip { white-space: normal; text-align: center; line-height: 1.25; }
 
 /* mappa dSEAS */
-.meta a.aula-map { display: inline-flex; align-items: center; gap: 6px; color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.meta a.aula-map, .kv a.aula-map { display: inline-flex; align-items: center; gap: 6px; color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .mappa-dove { margin: 0; padding: 12px 20px 10px; color: var(--ink-2); font-size: 14px; }
 iframe.mappa { display: block; width: calc(100% - 24px); margin: 0 12px; height: calc(100dvh - 190px); min-height: 460px; border: 0; border-radius: 16px; background: #eef3f6; }
 
@@ -173,3 +173,4 @@ iframe.mappa { display: block; width: calc(100% - 24px); margin: 0 12px; height:
 .top .ricarica svg { width: 17px; height: 17px; }
 .top .eyebrow { letter-spacing: .05em; }
 .top h1 { padding-right: 44px; }
+.kv a.aula-map svg { width: 16px; height: 16px; flex: none; }
