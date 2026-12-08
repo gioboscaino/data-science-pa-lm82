@@ -202,7 +202,7 @@
    "inizio": "15:00",
    "fine": "17:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -215,7 +215,7 @@
    "inizio": "15:00",
    "fine": "17:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -280,7 +280,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -293,7 +293,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -514,7 +514,7 @@
    "inizio": "15:00",
    "fine": "17:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -527,7 +527,7 @@
    "inizio": "15:00",
    "fine": "17:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "corso_integrato": "Data and Text Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -618,7 +618,7 @@
    "inizio": "15:00",
    "fine": "17:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -631,7 +631,7 @@
    "inizio": "15:00",
    "fine": "17:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "corso_integrato": "Data and Text Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -761,7 +761,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -774,7 +774,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -787,7 +787,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -800,7 +800,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "corso_integrato": "Data and Text Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -917,7 +917,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -930,7 +930,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -956,7 +956,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -969,7 +969,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -2451,7 +2451,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -2464,7 +2464,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -2828,7 +2828,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -2841,7 +2841,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -2971,7 +2971,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -2984,7 +2984,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -3166,7 +3166,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -3179,7 +3179,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -3205,7 +3205,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -3218,7 +3218,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -3595,7 +3595,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -3608,7 +3608,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -3764,7 +3764,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -3777,7 +3777,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "corso_integrato": "Data and Text Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -3933,7 +3933,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -3946,7 +3946,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -4544,7 +4544,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -4557,7 +4557,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "corso_integrato": "Data and Text Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -4765,7 +4765,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -4778,7 +4778,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -4999,7 +4999,7 @@
    "inizio": "15:00",
    "fine": "17:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -5012,7 +5012,7 @@
    "inizio": "15:00",
    "fine": "17:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "corso_integrato": "Data and Text Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -5129,7 +5129,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -5142,7 +5142,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -5181,7 +5181,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -5194,7 +5194,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "corso_integrato": "Data and Text Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -5220,7 +5220,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -5233,7 +5233,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Statistical Learning for High Dimensional Data",
-   "corso_integrato": null,
+   "corso_integrato": "Networks and High Dimensional Data Analysis C.I.",
    "cfu": 6,
    "docenti": [
     "L. Augugliaro"
@@ -5829,7 +5829,7 @@
    "anno": 1,
    "data": "2026-11-24",
    "inizio": "15:00",
-   "fine": "17:00",
+   "fine": "18:00",
    "insegnamento": "Big Data Tools",
    "corso_integrato": "Big Data C.I.",
    "cfu": 6,
@@ -5865,19 +5865,6 @@
    "aula": "T220 - E.9"
   },
   {
-   "anno": 1,
-   "data": "2026-11-24",
-   "inizio": "17:00",
-   "fine": "18:00",
-   "insegnamento": "Big Data Tools",
-   "corso_integrato": "Big Data C.I.",
-   "cfu": 6,
-   "docenti": [
-    "I. Siragusa"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
-  },
-  {
    "anno": 2,
    "data": "2026-11-24",
    "inizio": "17:00",
@@ -5896,7 +5883,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Data and Text Mining C.I.",
+   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -5909,7 +5896,7 @@
    "inizio": "08:00",
    "fine": "10:00",
    "insegnamento": "Data Mining",
-   "corso_integrato": "Modelli Statistici e Data Mining C.I.",
+   "corso_integrato": "Data and Text Mining C.I.",
    "cfu": 6,
    "docenti": [
     "A. Albano"
@@ -6232,7 +6219,7 @@
    "anno": 1,
    "data": "2026-11-27",
    "inizio": "09:00",
-   "fine": "10:00",
+   "fine": "12:00",
    "insegnamento": "Big Data Tools",
    "corso_integrato": "Big Data C.I.",
    "cfu": 6,
@@ -6253,19 +6240,6 @@
     "M. La Cascia"
    ],
    "aula": "A320 - E.6"
-  },
-  {
-   "anno": 1,
-   "data": "2026-11-27",
-   "inizio": "10:00",
-   "fine": "12:00",
-   "insegnamento": "Big Data Tools",
-   "corso_integrato": "Big Data C.I.",
-   "cfu": 6,
-   "docenti": [
-    "I. Siragusa"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
   },
   {
    "anno": 2,
@@ -6312,7 +6286,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -6325,7 +6299,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -6519,19 +6493,6 @@
    "data": "2026-12-01",
    "inizio": "15:00",
    "fine": "17:00",
-   "insegnamento": "Big Data Tools",
-   "corso_integrato": "Big Data C.I.",
-   "cfu": 6,
-   "docenti": [
-    "I. Siragusa"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
-  },
-  {
-   "anno": 1,
-   "data": "2026-12-01",
-   "inizio": "15:00",
-   "fine": "17:00",
    "insegnamento": "Processi Stocastici",
    "corso_integrato": "Processi Stocastici e Reti Stocastiche C.I.",
    "cfu": 6,
@@ -6552,19 +6513,6 @@
     "P. Gallo"
    ],
    "aula": "T220 - E.9"
-  },
-  {
-   "anno": 1,
-   "data": "2026-12-01",
-   "inizio": "17:00",
-   "fine": "18:00",
-   "insegnamento": "Big Data Tools",
-   "corso_integrato": "Big Data C.I.",
-   "cfu": 6,
-   "docenti": [
-    "I. Siragusa"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
   },
   {
    "anno": 2,
@@ -6637,7 +6585,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -6650,7 +6598,7 @@
    "inizio": "10:00",
    "fine": "12:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -6882,19 +6830,6 @@
    "anno": 1,
    "data": "2026-12-04",
    "inizio": "09:00",
-   "fine": "10:00",
-   "insegnamento": "Big Data Tools",
-   "corso_integrato": "Big Data C.I.",
-   "cfu": 6,
-   "docenti": [
-    "I. Siragusa"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
-  },
-  {
-   "anno": 1,
-   "data": "2026-12-04",
-   "inizio": "09:00",
    "fine": "11:00",
    "insegnamento": "Tecnologie per i Big Data",
    "corso_integrato": "Big Data C.I.",
@@ -6903,19 +6838,6 @@
     "M. La Cascia"
    ],
    "aula": "A320 - E.6"
-  },
-  {
-   "anno": 1,
-   "data": "2026-12-04",
-   "inizio": "10:00",
-   "fine": "12:00",
-   "insegnamento": "Big Data Tools",
-   "corso_integrato": "Big Data C.I.",
-   "cfu": 6,
-   "docenti": [
-    "I. Siragusa"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
   },
   {
    "anno": 2,
@@ -8184,7 +8106,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
+   "corso_integrato": null,
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -8197,7 +8119,7 @@
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistical Models for Volatility in Finance",
-   "corso_integrato": null,
+   "corso_integrato": "Performance Statistics and Statistical Models in Finance C.I.",
    "cfu": 6,
    "docenti": [
     "E. Vassallo"
@@ -8582,5 +8504,5 @@
    "aula": "A210 - Manlio Mangia - E.6"
   }
  ],
- "aggiornato": "2026-12-04 16:17"
+ "aggiornato": "2026-12-08 09:24"
 }
